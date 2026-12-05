@@ -1,2 +1,2 @@
-# competitive-programming
+# Competitive Programming
 Competitive Programming Problem Codes.
