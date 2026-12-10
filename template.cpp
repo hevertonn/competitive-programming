@@ -2,7 +2,7 @@
 using namespace std;
 
 #define endl "\n"
-#define debug(v) cout << #v << " = " << v endl
+#define debug(v) cout << #v << " = " << v << endl
 
 typedef long long ll;
 
